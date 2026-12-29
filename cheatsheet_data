@@ -51,6 +51,14 @@ pni|node|pnpm install
 pnrd|node|pnpm run dev
 pnrb|node|pnpm run build
 port <number>|node|kill whatever process is on that port
+standards new <name>|standards|create a project with all the standards built in
+standards new <name> --github|standards|same, plus a private GitHub repo with main protected
+standards check|standards|report what this project is missing (changes nothing)
+standards prove|standards|make each mistake on purpose to confirm it's caught
+standards prove --no-e2e|standards|same, but skip the slower browser tests
+standards protect|standards|require a PR with passing checks on GitHub
+standards install|standards|apply ~/Projects/dev-standards to this Mac
+standards update|standards|pull the latest standards and install them
 py|python|python3
 venv|python|create + activate venv with uv
 ipy|python|ipython

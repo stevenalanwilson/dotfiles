@@ -44,8 +44,8 @@ Usage:
   cheatsheet -f          fuzzy search all entries with fzf
   cheatsheet -h          show this help
 
-Sections: nav, projects, code, files, git, node, python,
-          terraform, docker, utils, macos, ai
+Sections: nav, projects, code, files, git, node, standards,
+          python, terraform, docker, utils, macos, ai
 EOF
     return 0
   fi
